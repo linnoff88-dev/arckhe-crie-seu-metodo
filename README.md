@@ -1,50 +1,50 @@
-﻿# Crie seu mÃ©todo
+# Crie seu método
 
-**Se a prÃ³xima IA apaga seu trabalho, vocÃª estava polindo a ferramenta.** Pare de vender automaÃ§Ã£o. Comece a vender mÃ©todo.
+**Se a próxima IA apaga seu trabalho, você estava polindo a ferramenta.** Pare de vender automação. Comece a vender método.
 
-Curso aberto e gratuito do INEMA.CLUB em 7 aulas prÃ¡ticas, no formato INEMA Learning v7.2, em portuguÃªs, inglÃªs e espanhol.
+Curso aberto e gratuito do ARCKHÉ em 7 aulas práticas, no formato INEMA Learning v7.2, em português, inglês e espanhol.
 
-- PT: https://inematds.github.io/crie-seu-metodo-v72/
-- EN: https://inematds.github.io/crie-seu-metodo-v72/en/
-- ES: https://inematds.github.io/crie-seu-metodo-v72/es/
+- PT: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/
+- EN: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
+- ES: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/
 
 ## As aulas
 
-1. **A empresa em 3 camadas:** vocÃª coordena os agentes e os agentes atendem a equipe.
-2. **O assistente no chat:** a reuniÃ£o vira tarefa e a compra espera o seu "Confirmar".
-3. **A orquestra de agentes:** um agente por funÃ§Ã£o, com contexto e regras escritas.
-4. **Tudo com pinÃ§as:** o modelo de cada agente e a ferramenta que entra (ou nÃ£o).
-5. **Onde estÃ¡ o dinheiro:** o software virou commodity, o mÃ©todo nÃ£o.
-6. **Um Ã¢ngulo do anÃºncio ao vendedor:** congruÃªncia e vender perguntando.
-7. **CritÃ©rio humano:** o teste do modelo novo e os dados sensÃ­veis do cliente.
+1. **A empresa em 3 camadas:** você coordena os agentes e os agentes atendem a equipe.
+2. **O assistente no chat:** a reunião vira tarefa e a compra espera o seu "Confirmar".
+3. **A orquestra de agentes:** um agente por função, com contexto e regras escritas.
+4. **Tudo com pinças:** o modelo de cada agente e a ferramenta que entra (ou não).
+5. **Onde está o dinheiro:** o software virou commodity, o método não.
+6. **Um ângulo do anúncio ao vendedor:** congruência e vender perguntando.
+7. **Critério humano:** o teste do modelo novo e os dados sensíveis do cliente.
 
-Cada aula tem diagrama clicÃ¡vel, modelos para copiar, prÃ¡tica com "pronto quando" e teste comentado. O progresso fica no seu navegador.
+Cada aula tem diagrama clicável, modelos para copiar, prática com "pronto quando" e teste comentado. O progresso fica no seu navegador.
 
 ## Como editar
 
-O conteÃºdo fica em `conteudo/<lang>/`. NÃ£o edite o HTML Ã  mÃ£o:
+O conteúdo fica em `conteudo/<lang>/`. Não edite o HTML à mão:
 
 ```bash
 python3 gerar.py && python3 gerar.py --lang en && python3 gerar.py --lang es
 python3 validar.py --links
 ```
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ
 
 - [Ficha completa deste curso](https://www.inema.club/cursos/386-crie-seu-metodo-gestao-com-agentes-e-o-metodo-que-vale-mais-que-o-software/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
 
 ---
 
 ## English
 
-**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson INEMA.CLUB course on running a company with agents and packaging a repeatable method: https://inematds.github.io/crie-seu-metodo-v72/en/
+**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson ARCKHÉ course on running a company with agents and packaging a repeatable method: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
 
-## EspaÃ±ol
+## Español
 
-**Si la prÃ³xima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de INEMA.CLUB en 7 clases para gestionar la empresa con agentes y empaquetar un mÃ©todo repetible: https://inematds.github.io/crie-seu-metodo-v72/es/
+**Si la próxima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de ARCKHÉ en 7 clases para gestionar la empresa con agentes y empaquetar un método repetible: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ

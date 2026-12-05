@@ -2,7 +2,7 @@
 
 **Se a próxima IA apaga seu trabalho, você estava polindo a ferramenta.** Pare de vender automação. Comece a vender método.
 
-Curso aberto e gratuito do ARCKHÉ em 7 aulas práticas, no formato INEMA Learning v7.2, em português, inglês e espanhol.
+Curso aberto e gratuito do ARCKHÉ em 7 aulas práticas, no formato ARCKHÉ Learning v7.2, em português, inglês e espanhol.
 
 - PT: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/
 - EN: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
@@ -31,9 +31,9 @@ python3 validar.py --links
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/386-crie-seu-metodo-gestao-com-agentes-e-o-metodo-que-vale-mais-que-o-software/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
 
 ---
 

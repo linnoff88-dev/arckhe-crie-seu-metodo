@@ -31,9 +31,9 @@ python3 validar.py --links
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
 
 ---
 
